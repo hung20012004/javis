@@ -1,0 +1,6 @@
+{
+  "name": "JARVIS — Holographic Gesture Interface",
+  "description": "Real-time holographic 2D/3D workspace controlled via webcam hand tracking, multi-hand gestures, and JARVIS voice commands.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
